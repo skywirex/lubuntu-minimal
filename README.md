@@ -1,8 +1,14 @@
 # lubuntu-minimal
 Minimal Docker image using Lubuntu
 
-##Build
+## 🚀 Build with the default version
 
+```bash
+docker build -t lubuntu-minimal .
 ```
-docker build -t lubuntu-minimal:24.04 .
+
+## 🔁 Override the version at build time
+
+```bash
+docker build --build-arg UBUNTU_VERSION=25.04 -t lubuntu-minimal:25.04 .
 ```
