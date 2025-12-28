@@ -16,7 +16,7 @@ jobs:
         ubuntu_version:
           - "22.04"
           - "24.04"
-          - "25.04"
+          - "26.04"
 
     env:
       IMAGE_NAME: lubuntu-minimal
